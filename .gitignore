@@ -39,3 +39,7 @@ yours_wallet_keys.json
 
 # Brainstorm mockups (visual companion)
 .superpowers/
+
+# Local Claude Code / claude-flow state (machine-specific paths, never commit)
+.claude/
+.claude-flow/
